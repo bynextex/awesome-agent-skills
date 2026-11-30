@@ -2,7 +2,7 @@
 
 Curated directory of production `SKILL.md` packs, behavioral guardrails, MCP servers, and fast Rust CLI tools for AI coding agents (Claude Code, Cursor, Antigravity, Codex).
 
-AI kodlama ajanlari (Claude Code, Cursor, Antigravity, Codex) icin derlenmis `SKILL.md` paketleri, davranis kurallari, MCP sunuculari ve hizli Rust CLI araclari dizini.
+AI kodlama ajanları (Claude Code, Cursor, Antigravity, Codex) için derlenmiş `SKILL.md` paketleri, davranış kuralları, MCP sunucuları ve hızlı Rust CLI araçları dizini.
 
 ## Contents
 
@@ -11,7 +11,7 @@ AI kodlama ajanlari (Claude Code, Cursor, Antigravity, Codex) icin derlenmis `SK
 - [Behavioral Guardrails & Workflows](#behavioral-guardrails--workflows)
 - [Rust CLI & Token Optimization Tools](#rust-cli--token-optimization-tools)
 - [MCP Servers & Directories](#mcp-servers--directories)
-- [Turkce Ozet ve Katki Rehberi](#turkce-ozet-ve-katki-rehberi)
+- [Türkçe Özet ve Katkı Rehberi](#türkçe-özet-ve-katkı-rehberi)
 
 ## Core Skill Packs
 
@@ -40,12 +40,12 @@ AI kodlama ajanlari (Claude Code, Cursor, Antigravity, Codex) icin derlenmis `SK
 
 ---
 
-## Turkce Ozet ve Katki Rehberi
+## Türkçe Özet ve Katkı Rehberi
 
-Bu liste, yapay zeka kodlama ajanlarinin daha az hata yapmasi, daha az token tuketmesi ve deterministik calismasi icin kullanilan `SKILL.md` paketlerini ve Rust tabanli performans araclarini bir araya getirir.
+Bu liste, yapay zeka kodlama ajanlarının daha az hata yapması, daha az token tüketmesi ve deterministik çalışması için kullanılan `SKILL.md` paketlerini ve Rust tabanlı performans araçlarını bir araya getirir.
 
-- Kendi skill paketinizi veya MCP aracinizi eklemek icin [CONTRIBUTING.md](CONTRIBUTING.md) dosyasindaki kurallara uyarak Pull Request acabilirsiniz.
-- Tum baglantilar CI uzerinde otomatik format ve tekrar kontrolunden gecer.
+- Kendi skill paketinizi veya MCP aracınızı eklemek için [CONTRIBUTING.md](CONTRIBUTING.md) dosyasındaki kurallara uyarak Pull Request açabilirsiniz.
+- Tüm bağlantılar CI üzerinde otomatik format ve tekrar kontrolünden geçer.
 
 ## License / Lisans
 
