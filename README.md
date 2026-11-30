@@ -7,6 +7,7 @@ AI kodlama ajanlari (Claude Code, Cursor, Antigravity, Codex) icin derlenmis `SK
 ## Contents
 
 - [Core Skill Packs](#core-skill-packs)
+- [Production Engineering & UX](#production-engineering--ux)
 - [Behavioral Guardrails & Workflows](#behavioral-guardrails--workflows)
 - [Rust CLI & Token Optimization Tools](#rust-cli--token-optimization-tools)
 - [MCP Servers & Directories](#mcp-servers--directories)
@@ -21,6 +22,10 @@ AI kodlama ajanlari (Claude Code, Cursor, Antigravity, Codex) icin derlenmis `SK
 ## Behavioral Guardrails & Workflows
 
 - [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) - Four core LLM coding rules (think before coding, simplicity first, surgical changes, goal-driven execution).
+
+## Production Engineering & UX
+
+- [bynextex/beyond-prototype-skill](https://github.com/bynextex/beyond-prototype-skill) - 3-phase production gate for mobile and app development: UX state matrix, five-pillar audit (memory, edge cases, a11y, security, architecture), and static scanner.
 
 ## Rust CLI & Token Optimization Tools
 
