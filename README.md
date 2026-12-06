@@ -15,6 +15,7 @@ AI kodlama ajanları (Claude Code, Cursor, Antigravity, Codex) için derlenmiş 
 
 ## Core Skill Packs
 
+- [aistudio12/socialmediascraper-skills](https://github.com/aistudio12/socialmediascraper-skills) - Twenty MIT Skills for source-linked public-comment, creator and campaign research; [setup/docs](https://socialmediascraper.org/docs/) distinguish free instruction installation from authorized prepaid API data.
 - [bynextex/agent-skills-pack](https://github.com/bynextex/agent-skills-pack) - Production `SKILL.md` modules for Rust engineering (`rust-expert`), atomic Git workflows (`git-pr-architect`), token efficiency (`token-optimizer`), and API contract validation (`api-guardian`).
 - [anthropics/skills](https://github.com/anthropics/skills) - Official reference repository for the `SKILL.md` agent skill specification and example packs.
 - [mattpocock/skills](https://github.com/mattpocock/skills) - Engineering and productivity skills including `/grilling`, `/tdd`, and `/to-spec` workflows.
