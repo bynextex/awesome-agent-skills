@@ -18,6 +18,7 @@ AI kodlama ajanları (Claude Code, Cursor, Antigravity, Codex) için derlenmiş 
 - [bynextex/agent-skills-pack](https://github.com/bynextex/agent-skills-pack) - Production `SKILL.md` modules for Rust engineering (`rust-expert`), atomic Git workflows (`git-pr-architect`), token efficiency (`token-optimizer`), and API contract validation (`api-guardian`).
 - [anthropics/skills](https://github.com/anthropics/skills) - Official reference repository for the `SKILL.md` agent skill specification and example packs.
 - [mattpocock/skills](https://github.com/mattpocock/skills) - Engineering and productivity skills including `/grilling`, `/tdd`, and `/to-spec` workflows.
+- [nymphar-ai/lead-scorer-plugin](https://github.com/nymphar-ai/lead-scorer-plugin) - 32 skills for monitoring posts and comments, planning approved LinkedIn content, qualifying prospects, and tracking sales opportunities through a hosted MCP connection.
 
 ## Behavioral Guardrails & Workflows
 
